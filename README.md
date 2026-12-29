@@ -45,6 +45,13 @@ I enjoy using data to understand business problems, improve operational processe
 
 ##  Featured Projects
 
+### [Kova](https://github.com/mutumaian29/Kova) | Payment reconciliation and internal fraud review
+
+I built Kova to investigate manual wallet credits when a payment provider is slow to confirm a deposit. In one synthetic case, a delayed callback credited the same wallet twice. I used Python and DuckDB SQL to trace the payment from the provider receipt to both wallet entries and check what the operator knew at the time.
+
+[Try the interactive demo](https://kova-evaluation.artfulcup32768.chatgpt.site/) · [Explore the investigation notebooks](https://github.com/mutumaian29/Kova/blob/main/docs/notebooks.md)
+
+
 ### 🛡️ [Project Shield & Scale](https://github.com/mutumaian29/payments-intelligence): iGaming Payments & Risk Analytics
 
 > *Payments performance and fraud risk analysis on 20,000 simulated iGaming transaction attempts*
